@@ -75,11 +75,11 @@ StayLock aims to redefine decentralized tourism. The future development mileston
 5. **Decentralized Frontend (IPFS & ENS)**: Deploying the web frontend on IPFS to achieve 100% censorship resistance and high availability.
 
 # Profile
-- **Developer/Team Name**: [Your Name / Team Name]
+- **Developer/Team Name**: [Nguyen Van Tien]
 - **Core Technical Competencies**:
   - Frontend Engineering: React, Next.js (App Router), TypeScript, Tailwind CSS
   - Blockchain Development: Rust, Soroban Smart Contracts, Stellar SDK, Freighter API Integration
   - Backend Services: Supabase, PostgreSQL, Realtime WebSockets
-- **GitHub**: [Link to your GitHub profile]
-- **LinkedIn**: [Link to your LinkedIn profile]
-- **Contact Details**: [Your Email or messaging handle]
+- **GitHub**: [https://github.com/nvtien1411]
+- **LinkedIn**: [https://www.linkedin.com/in/blazextien/]
+- **Contact Details**: [nvtien2k6@gmail.com]
